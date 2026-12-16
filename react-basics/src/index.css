@@ -103,3 +103,51 @@ body {
   border-color: #1f2933;
   color: white;
 }
+
+.add-form {
+  background: white;
+  border: 1px solid #d9dde3;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.add-form h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.add-form label {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.add-form input,
+.add-form select {
+  padding: 8px 10px;
+  border: 1px solid #d9dde3;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.add-form button {
+  justify-self: start;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #1f2933;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-error {
+  margin: 0;
+  color: #c81e1e;
+  font-size: 14px;
+}

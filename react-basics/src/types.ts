@@ -8,3 +8,5 @@ export interface Plant {
 }
 
 export type StatusFilterValue = PlantStatus | "all";
+
+export type NewPlant = Omit<Plant, "id" | "siteId">;
